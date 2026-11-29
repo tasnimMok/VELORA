@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | VELORA</title>
+
+    <link rel="stylesheet" href="../CSS/contact.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header and Navigation Section -->
+
+    <header class="header">
+
+        <a href="home.html" class="logo">
+            <img src="../IMAGES/logo.png" alt="VELORA Restaurant Logo" class="logo-image">
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="navigation" id="navigation">
+            <a href="home.html">HOME</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="menu.html">MENU</a>
+            <a href="contact.html" class="active">CONTACT US</a>
+            <a href="reservation.html" class="reservation-link">MAKE RESERVATION</a>
+            <a href="game.html" class="game-link">GAME ✦</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Contact Hero Section -->
+
+    <section class="contact-hero">
+
+        <div class="hero-content">
+            <p class="hero-subtitle">WE WOULD LOVE TO HEAR FROM YOU</p>
+
+            <h1>Let's Start a Conversation</h1>
+
+            <p>
+                Whether you have a question, a special request, or simply
+                wish to know more about VELORA, we are here to help.
+            </p>
+
+            <a href="#contact-details" class="hero-button">GET IN TOUCH</a>
+        </div>
+
+    </section>
+
+
+    <!-- Contact Introduction Section -->
+
+    <section class="contact-intro">
+
+        <p class="section-label">CONTACT VELORA</p>
+
+        <h2>Every Great Experience Begins With a Conversation</h2>
+
+        <p>
+            At VELORA, we believe that exceptional hospitality begins
+            before you even arrive. Our team is happy to assist you with
+            your questions, dining enquiries and special requests.
+            Reach out to us and let us make your experience memorable.
+        </p>
+
+    </section>
+
+
+    <!-- Contact Information and Form Section -->
+
+    <section class="contact-section" id="contact-details">
+
+        <div class="contact-information">
+
+            <p class="section-label">WE ARE HERE FOR YOU</p>
+
+            <h2>Get in Touch</h2>
+
+            <p class="information-description">
+                Have something in mind? We would be delighted to hear from you.
+                Contact our team using the details below or send us a message.
+            </p>
+
+
+            <!-- Email Information -->
+
+            <div class="information-item">
+
+                <div class="information-icon">✉</div>
+
+                <div>
+                    <h3>Email Us</h3>
+                    <p>
+            <a href="mailto:velorarestaurant1@gmail.com">
+                velorarestaurant1@gmail.com
+            </a>
+        </p>
+                </div>
+
+            </div>
+
+
+            <!-- Phone Information -->
+
+            <div class="information-item">
+
+                <div class="information-icon">☎</div>
+
+                <div>
+                    <h3>Call Us</h3>
+                    <p>+971 6 000 0000</p>
+                </div>
+
+            </div>
+
+
+            <!-- Location Information -->
+
+            <div class="information-item">
+
+                <div class="information-icon">⌖</div>
+
+                <div>
+                    <h3>Find Us</h3>
+                    <p>Sharjah, United Arab Emirates</p>
+                </div>
+
+            </div>
+
+
+            <!-- Opening Hours -->
+
+            <div class="information-item">
+
+                <div class="information-icon">◷</div>
+
+                <div>
+                    <h3>Opening Hours</h3>
+                    <table class="hours-table">
+                        <caption>DAILY SERVICE</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">SERVICE</th>
+                                <th scope="col">HOURS</th>
+                                <th scope="col">LAST SEATING</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Lunch</td>
+                                <td>12:00 PM - 3:30 PM</td>
+                                <td>3:00 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Dinner</td>
+                                <td>6:00 PM - 10:30 PM</td>
+                                <td>10:00 PM</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+            <!-- Good To Know -->
+
+            <div class="information-item">
+
+                <div class="information-icon">✦</div>
+
+                <div>
+                    <h3>Good to Know</h3>
+                    <ul class="good-to-know">
+                        <li>Reservations are held for 15 minutes.</li>
+                        <li>Our dress code is smart casual.</li>
+                        <li>Please tell us about any allergies when you book.</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Contact Form -->
+
+        <div class="contact-form-container">
+
+            <p class="section-label">SEND US A MESSAGE</p>
+
+            <h2>We'd Love to Hear From You</h2>
+
+            <form id="contact-form" novalidate>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="full-name">Full Name</label>
+                        <input type="text" id="full-name" name="full-name"
+                            placeholder="Enter your full name" required>
+                        <p class="field-error" id="contact-name-error"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email"
+                            placeholder="Enter your email" required>
+                        <p class="field-error" id="contact-email-error"></p>
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+
+                    <select id="subject" name="subject" required>
+                        <option value="" disabled selected>Select a subject</option>
+                        <option value="General Enquiry">General Enquiry</option>
+                        <option value="Dining Enquiry">Dining Enquiry</option>
+                        <option value="Special Request">Special Request</option>
+                        <option value="Feedback">Feedback</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <p class="field-error" id="contact-subject-error"></p>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+
+                    <textarea id="message" name="message" rows="6"
+                        placeholder="Write your message here..." required></textarea>
+                    <p class="field-error" id="contact-message-error"></p>
+                </div>
+
+
+                <button type="submit" class="submit-button">
+                    SEND MESSAGE
+                </button>
+
+                <p id="form-message" class="form-message"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Location Banner Section -->
+
+    <section class="location-section">
+
+        <div class="location-content">
+
+            <p class="section-label">YOUR NEXT EXPERIENCE</p>
+
+            <h2>We Look Forward to Welcoming You</h2>
+
+            <p>
+                Discover a dining experience where exceptional flavours,
+                thoughtful service and elegant surroundings come together.
+                We look forward to seeing you at VELORA.
+            </p>
+
+            <p class="location-name">SHARJAH, UNITED ARAB EMIRATES</p>
+
+            <iframe class="location-map"
+                title="Map showing the VELORA location in Sharjah"
+                src="https://www.google.com/maps?q=Sharjah,United+Arab+Emirates&output=embed"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </div>
+
+    </section>
+
+
+
+<!-- Footer Section -->
+
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+
+            <a href="home.html">
+                <img src="../IMAGES/logo.png" alt="VELORA Restaurant Logo" class="footer-logo">
+            </a>
+
+            <p>The Art of Excellence</p>
+
+            <p class="footer-description">
+                Celebrating international flavours and exceptional
+                dining experiences.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>EXPLORE</h3>
+
+            <a href="home.html">HOME</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="menu.html">MENU</a>
+            <a href="contact.html">CONTACT US</a>
+            <a href="reservation.html">MAKE RESERVATION</a>
+            <a href="game.html">GAME ✦</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>GET IN TOUCH</h3>
+
+            <p>Sharjah, United Arab Emirates</p>
+
+            <a href="mailto:velorarestaurant1@gmail.com">velorarestaurant1@gmail.com</a>
+
+            <a href="tel:+97160000000">+971 6 000 0000</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>FOLLOW US</h3>
+
+            <a href="https://www.instagram.com/" target="_blank">Instagram ↗</a>
+            <a href="https://www.facebook.com/" target="_blank">Facebook ↗</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>&copy; 2026 VELORA. All Rights Reserved.</p>
+
+        <p>Crafted with Excellence.</p>
+
+    </div>
+
+</footer>
+
+
+
+    <script src="../JS/contact.js"></script>
+
+</body>
+</html>

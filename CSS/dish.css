@@ -1,0 +1,915 @@
+
+/* =========================================
+   VELORA - COMMON DISH PAGE STYLESHEET
+   Used by all individual dish pages
+========================================= */
+
+
+/* GENERAL PAGE STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F7F3ED;
+    color: #211D1A;
+    font-family: "Montserrat", Arial, sans-serif;
+}
+
+
+/* =========================================
+   HEADER AND NAVIGATION
+========================================= */
+
+.header {
+    width: 100%;
+    background-color: #211D1A;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(168, 139, 106, 0.25);
+}
+
+.header-container {
+    max-width: 1400px;
+    min-height: 90px;
+    margin: auto;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-image {
+    height: 55px;
+    width: auto;
+    max-width: 180px;
+    object-fit: contain;
+    display: block;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navigation a {
+    color: #F7F3ED;
+    text-decoration: none;
+    font-size: 0.76rem;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: #A88B6A;
+}
+
+.navigation .reservation-link {
+    border: 1px solid #A88B6A;
+    padding: 12px 17px;
+}
+
+.navigation .reservation-link:hover {
+    background-color: #A88B6A;
+    color: #211D1A;
+}
+
+.navigation .game-link {
+    color: #E6D8C5;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 27px;
+    height: 2px;
+    background-color: #F7F3ED;
+    margin: 6px;
+}
+
+
+/* =========================================
+   DISH HERO SECTION
+========================================= */
+
+.dish-hero {
+    min-height: 390px;
+    background:
+        linear-gradient(rgba(20, 15, 12, 0.68), rgba(20, 15, 12, 0.72)),
+        url("../IMAGES/Appetizers.png");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.dish-hero-content {
+    max-width: 750px;
+}
+
+.eyebrow {
+    color: #D4B995;
+    font-size: 0.8rem;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.dish-hero h1 {
+    color: #F7F3ED;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.dish-hero-content > p:not(.eyebrow) {
+    color: #E6D8C5;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 14px 27px;
+    background-color: #A88B6A;
+    color: #211D1A;
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: #E6D8C5;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   MAIN DISH SECTION
+========================================= */
+
+.dish-section {
+    max-width: 1250px;
+    margin: auto;
+    padding: 100px 6%;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 65px;
+    align-items: start;
+}
+
+.dish-image-container {
+    position: relative;
+}
+
+.main-dish-image {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 3px;
+    display: block;
+    box-shadow: 0 18px 40px rgba(33, 29, 26, 0.15);
+}
+
+.image-caption {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 15px;
+    color: #8A7560;
+    font-size: 0.63rem;
+    letter-spacing: 1.2px;
+}
+
+.dish-content {
+    padding-top: 10px;
+}
+
+.section-label {
+    color: #A88B6A;
+    font-size: 0.72rem;
+    letter-spacing: 2.5px;
+    margin-bottom: 15px;
+}
+
+.dish-content h2,
+.recommendation-section h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 2.8rem;
+    font-weight: 500;
+    color: #211D1A;
+    line-height: 1.2;
+}
+
+.dish-description {
+    color: #665B52;
+    font-size: 0.9rem;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+
+/* DISH PRICE */
+
+.dish-price {
+    margin-top: 28px;
+    padding: 18px 0;
+    border-top: 1px solid #D9CBB9;
+    border-bottom: 1px solid #D9CBB9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dish-price span {
+    color: #8A7560;
+    font-size: 0.72rem;
+    letter-spacing: 2px;
+}
+
+.dish-price strong {
+    color: #A88B6A;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   INTERACTIVE INFORMATION TABS
+========================================= */
+
+.information-area {
+    margin-top: 35px;
+}
+
+.information-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-bottom: 1px solid #D9CBB9;
+    padding-bottom: 15px;
+}
+
+.tab-button {
+    border: 1px solid #C7B59F;
+    background: transparent;
+    color: #5D5044;
+    padding: 11px 16px;
+    font-family: inherit;
+    font-size: 0.72rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tab-button:hover {
+    background-color: #E6D8C5;
+}
+
+.tab-button.active {
+    background-color: #4A382E;
+    border-color: #4A382E;
+    color: #F7F3ED;
+}
+
+.information-panel {
+    padding-top: 25px;
+    animation: panelFade 0.35s ease;
+}
+
+@keyframes panelFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.information-panel h3 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    color: #4A382E;
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.information-panel > p {
+    color: #665B52;
+    font-size: 0.84rem;
+    line-height: 1.8;
+}
+
+.hidden {
+    display: none;
+}
+
+
+/* =========================================
+   DISH DETAILS
+========================================= */
+
+.detail-list {
+    margin-top: 22px;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 13px 0;
+    border-bottom: 1px solid #E4D9CC;
+}
+
+.detail-item span {
+    color: #A88B6A;
+    font-size: 0.67rem;
+    letter-spacing: 1px;
+}
+
+.detail-item strong {
+    color: #4A382E;
+    font-size: 0.78rem;
+    font-weight: 500;
+    text-align: right;
+}
+
+
+/* =========================================
+   INGREDIENT CARDS
+========================================= */
+
+.panel-intro {
+    margin-bottom: 22px;
+}
+
+.ingredient-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.ingredient-card {
+    background-color: #EFE7DC;
+    padding: 15px 8px;
+    text-align: center;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.ingredient-card:hover {
+    border-color: #A88B6A;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(33, 29, 26, 0.08);
+}
+
+.ingredient-card img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.ingredient-card p {
+    color: #4A382E;
+    font-size: 0.68rem;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   NUTRITION INFORMATION
+========================================= */
+
+.nutrition-intro {
+    margin-bottom: 22px;
+}
+
+.nutrition-table {
+    width: 100%;
+}
+
+.nutrition-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 13px 5px;
+    border-bottom: 1px solid #E4D9CC;
+    color: #665B52;
+    font-size: 0.78rem;
+}
+
+.nutrition-heading {
+    color: #A88B6A;
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+}
+
+.total-row {
+    color: #4A382E;
+    font-size: 0.85rem;
+}
+
+.total-row strong:last-child {
+    color: #A88B6A;
+}
+
+
+/* NUTRITION MACRONUTRIENTS */
+
+.macro-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.macro-chip {
+    background-color: #EFE7DC;
+    border: 1px solid #E0D2C1;
+    padding: 15px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.macro-chip:hover {
+    border-color: #A88B6A;
+    transform: translateY(-4px);
+}
+
+.macro-icon {
+    font-size: 1.3rem;
+}
+
+.macro-label {
+    color: #8A7560;
+    font-size: 0.62rem;
+    letter-spacing: 1px;
+}
+
+.macro-value {
+    color: #4A382E;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   RECOMMENDATION SECTION
+========================================= */
+
+.recommendation-section {
+    background-color: #EFE7DC;
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.recommendation-section h2 {
+    margin-bottom: 12px;
+}
+
+.recommendation-description {
+    color: #76695E;
+    font-size: 0.85rem;
+    margin-bottom: 35px;
+}
+
+.recommendation-card {
+    max-width: 380px;
+    margin: auto;
+    text-align: left;
+    background-color: #F7F3ED;
+    transition: transform 0.3s ease;
+}
+
+.recommendation-card:hover {
+    transform: translateY(-6px);
+}
+
+.recommendation-card a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.recommendation-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.recommendation-text {
+    padding: 22px;
+}
+
+.recommendation-text h3 {
+    color: #4A382E;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.7rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.recommendation-text span {
+    color: #A88B6A;
+    font-size: 0.67rem;
+    letter-spacing: 1.5px;
+}
+
+.back-menu-button {
+    display: inline-block;
+    margin-top: 35px;
+    color: #4A382E;
+    border: 1px solid #A88B6A;
+    padding: 13px 25px;
+    text-decoration: none;
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease;
+}
+
+.back-menu-button:hover {
+    background-color: #4A382E;
+    color: #F7F3ED;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+
+/* FOOTER */
+
+.footer {
+    background-color: #171412;
+    color: #E6D8C5;
+    padding: 65px 8% 20px;
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.3fr 0.8fr;
+    gap: 40px;
+    padding-bottom: 50px;
+}
+
+.footer-logo {
+    height: 50px;
+    width: auto;
+    max-width: 170px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.footer-brand > p:first-of-type {
+    color: #A88B6A;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.footer-description {
+    color: #B9ADA1;
+    font-size: 11px;
+    line-height: 1.9;
+    max-width: 250px;
+}
+
+.footer h3 {
+    color: #A88B6A;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-column a,
+.footer-column p {
+    color: #C8BDB2;
+    font-size: 11px;
+    margin-bottom: 13px;
+    transition: 0.3s;
+}
+
+.footer-column a {
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    color: #A88B6A;
+}
+
+.footer-bottom {
+    border-top: 1px solid #40372F;
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.footer-bottom p {
+    color: #94877C;
+    font-size: 10px;
+}
+
+
+/* FOOTER RESPONSIVENESS */
+
+@media (max-width: 1050px) {
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .footer {
+        padding: 50px 25px 20px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .navigation {
+        gap: 14px;
+    }
+
+    .navigation a {
+        font-size: 0.67rem;
+    }
+
+    .dish-section {
+        gap: 35px;
+        padding: 75px 5%;
+    }
+
+    .main-dish-image {
+        height: 460px;
+    }
+
+    .ingredient-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 800px) {
+
+    /* Header */
+
+    .header-container {
+        min-height: 80px;
+    }
+
+    .logo-image {
+        height: 48px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: #211D1A;
+        flex-direction: column;
+        align-items: center;
+        padding: 25px 15px;
+        gap: 23px;
+        border-top: 1px solid rgba(168, 139, 106, 0.25);
+    }
+
+    .navigation.show {
+        display: flex;
+    }
+
+    .navigation a {
+        font-size: 0.78rem;
+    }
+
+
+    /* Hero */
+
+    .dish-hero {
+        min-height: 330px;
+    }
+
+
+    /* Main Dish */
+
+    .dish-section {
+        grid-template-columns: 1fr;
+        max-width: 650px;
+        gap: 40px;
+        padding: 65px 6%;
+    }
+
+    .main-dish-image {
+        height: 420px;
+    }
+
+    .dish-content h2,
+    .recommendation-section h2 {
+        font-size: 2.4rem;
+    }
+
+
+    /* Footer */
+
+    .footer {
+        padding: 50px 7% 25px;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 550px) {
+
+    /* Hero */
+
+    .dish-hero {
+        min-height: 300px;
+    }
+
+    .dish-hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .eyebrow {
+        font-size: 0.68rem;
+        letter-spacing: 2.5px;
+    }
+
+
+    /* Main Dish */
+
+    .main-dish-image {
+        height: 330px;
+    }
+
+    .image-caption {
+        font-size: 0.52rem;
+    }
+
+    .dish-content h2,
+    .recommendation-section h2 {
+        font-size: 2.1rem;
+    }
+
+
+    /* Information Tabs */
+
+    .information-tabs {
+        gap: 6px;
+    }
+
+    .tab-button {
+        flex: 1;
+        padding: 10px 7px;
+        font-size: 0.65rem;
+    }
+
+
+    /* Ingredient Cards */
+
+    .ingredient-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* Dish Details */
+
+    .detail-item {
+        align-items: flex-start;
+    }
+
+    .detail-item strong {
+        max-width: 58%;
+    }
+
+
+    /* Nutrition Cards */
+
+    .macro-row {
+        gap: 7px;
+    }
+
+    .macro-chip {
+        padding: 12px 5px;
+    }
+
+    .macro-label {
+        font-size: 0.55rem;
+    }
+
+    .macro-value {
+        font-size: 1.1rem;
+    }
+
+
+    /* Footer */
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-brand {
+        max-width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}

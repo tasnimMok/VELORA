@@ -1,0 +1,659 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Make a Reservation | VELORA</title>
+
+    <link rel="stylesheet" href="../CSS/reservation.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Header and Navigation Section -->
+
+    <header class="header">
+
+        <div class="header-container">
+
+            <a href="home.html" class="logo">
+
+                <img
+                    src="../IMAGES/logo.png"
+                    alt="VELORA Restaurant Logo"
+                    class="logo-image"
+                >
+
+            </a>
+
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+
+            <nav class="navigation" id="navigation">
+
+                <a href="home.html">HOME</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="menu.html">MENU</a>
+                <a href="contact.html">CONTACT US</a>
+                <a href="reservation.html" class="reservation-link active">MAKE RESERVATION</a>
+                <a href="game.html" class="game-link">GAME ✦</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- Reservation Hero Section -->
+
+    <section class="reservation-hero">
+
+        <div class="reservation-hero-content">
+
+            <p class="eyebrow">YOUR TABLE, YOUR MOMENT</p>
+
+            <h1>An Evening Worth Remembering.</h1>
+
+            <p>
+
+                Every memorable experience begins with a seat at the table.
+                Let us make your next visit to VELORA truly special.
+
+            </p>
+
+            <a href="#reservation-form" class="hero-button">
+
+                RESERVE YOUR TABLE
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Reservation Introduction Section -->
+
+    <main>
+
+        <section class="reservation-intro">
+
+            <p class="section-label">THE VELORA EXPERIENCE</p>
+
+            <h2>We Saved a Place for You.</h2>
+
+            <p>
+
+                Whether it is a quiet dinner, a celebration with loved ones
+                or simply an evening of exceptional food, we look forward
+                to welcoming you. Share your details below and let us know
+                how we can make your visit special.
+
+            </p>
+
+        </section>
+
+
+
+        <!-- Reservation Form Section -->
+
+        <section class="reservation-section" id="reservation-form">
+
+
+            <!-- Form Introduction -->
+
+            <div class="reservation-heading">
+
+                <p class="section-label">BEGIN YOUR EXPERIENCE</p>
+
+                <h2>Make a Reservation</h2>
+
+                <p>
+
+                    Complete the details below to create your reservation request.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="reservation-layout">
+
+
+                <!-- Reservation Form -->
+
+                <form class="reservation-form" id="reservation-form-details" novalidate>
+
+
+                    <!-- Guest Information -->
+
+                    <div class="form-section-heading">
+
+                        <span class="form-number">01</span>
+
+                        <div>
+
+                            <h3>Guest Information</h3>
+
+                            <p>Let us know who we are welcoming.</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-grid">
+
+
+                        <div class="form-group">
+
+                            <label for="guest-name">Full Name</label>
+
+                            <input
+                                type="text"
+                                id="guest-name"
+                                name="guest-name"
+                                placeholder="Enter your full name"
+                                required
+                            >
+                            <p class="field-error" id="guest-name-error"></p>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="guest-email">Email Address</label>
+
+                            <input
+                                type="email"
+                                id="guest-email"
+                                name="guest-email"
+                                placeholder="example@email.com"
+                                required
+                            >
+                            <p class="field-error" id="guest-email-error"></p>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="guest-phone">Phone Number</label>
+
+                            <input
+                                type="tel"
+                                id="guest-phone"
+                                name="guest-phone"
+                                placeholder="Enter your phone number"
+                                required
+                            >
+                            <p class="field-error" id="guest-phone-error"></p>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="guest-count">Number of Guests</label>
+
+                            <select id="guest-count" name="guest-count" required>
+
+                                <option value="">Select guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7">7 Guests</option>
+                                <option value="8">8 Guests</option>
+
+                            </select>
+                            <p class="field-error" id="guest-count-error"></p>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- Reservation Details -->
+
+                    <div class="form-divider"></div>
+
+
+                    <div class="form-section-heading">
+
+                        <span class="form-number">02</span>
+
+                        <div>
+
+                            <h3>Your Dining Plans</h3>
+
+                            <p>Choose when you would like to join us.</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-grid">
+
+
+                        <div class="form-group">
+
+                            <label for="reservation-date">Reservation Date</label>
+
+                            <input
+                                type="date"
+                                id="reservation-date"
+                                name="reservation-date"
+                                required
+                            >
+                            <p class="field-error" id="reservation-date-error"></p>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="reservation-time">Preferred Time</label>
+
+                            <select
+                                id="reservation-time"
+                                name="reservation-time"
+                                required
+                            >
+
+                                <option value="">Select a time</option>
+                                <option value="12:00 PM">12:00 PM</option>
+                                <option value="12:30 PM">12:30 PM</option>
+                                <option value="1:00 PM">1:00 PM</option>
+                                <option value="1:30 PM">1:30 PM</option>
+                                <option value="2:00 PM">2:00 PM</option>
+                                <option value="2:30 PM">2:30 PM</option>
+                                <option value="3:00 PM">3:00 PM</option>
+                                <option value="6:00 PM">6:00 PM</option>
+                                <option value="6:30 PM">6:30 PM</option>
+                                <option value="7:00 PM">7:00 PM</option>
+                                <option value="7:30 PM">7:30 PM</option>
+                                <option value="8:00 PM">8:00 PM</option>
+                                <option value="8:30 PM">8:30 PM</option>
+                                <option value="9:00 PM">9:00 PM</option>
+                                <option value="9:30 PM">9:30 PM</option>
+                                <option value="10:00 PM">10:00 PM</option>
+
+                            </select>
+                            <p class="field-error" id="reservation-time-error"></p>
+
+                        </div>
+
+
+                        <div class="form-group full-width">
+
+                            <label for="occasion">Occasion</label>
+
+                            <select id="occasion" name="occasion">
+
+                                <option value="Casual Dining">Casual Dining</option>
+                                <option value="Birthday">Birthday</option>
+                                <option value="Anniversary">Anniversary</option>
+                                <option value="Family Gathering">Family Gathering</option>
+                                <option value="Business Dinner">Business Dinner</option>
+                                <option value="Special Celebration">Special Celebration</option>
+
+                            </select>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- Special Requests -->
+
+                    <div class="form-divider"></div>
+
+
+                    <div class="form-section-heading">
+
+                        <span class="form-number">03</span>
+
+                        <div>
+
+                            <h3>Make It Special</h3>
+
+                            <p>A little detail can make a big difference.</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="special-requests">Special Requests</label>
+
+                        <textarea
+                            id="special-requests"
+                            name="special-requests"
+                            rows="5"
+                            placeholder="Tell us about any seating preferences or special arrangements..."
+                        ></textarea>
+                        <p class="field-error" id="special-requests-error"></p>
+
+                    </div>
+
+
+                    <p class="form-note">
+
+                        Please note that special requests are subject to availability.
+
+                    </p>
+
+
+
+                    <!-- Submit Button -->
+
+                    <button type="submit" class="reservation-submit">
+
+                        REQUEST A RESERVATION
+
+                        <span>→</span>
+
+                    </button>
+
+
+                    <p class="form-disclaimer">
+
+                        This form is a demonstration of VELORA's online reservation
+                        experience. Submitting it will display a request summary.
+
+                    </p>
+
+
+                </form>
+
+
+
+                <!-- Reservation Side Information -->
+
+                <aside class="reservation-side">
+
+
+                    <div class="side-image">
+
+                        <img
+                            src="../IMAGES/p111.jpg"
+                            alt="Elegant VELORA dining experience"
+                        >
+
+                    </div>
+
+
+                    <div class="side-content">
+
+                        <p class="section-label">A MOMENT AT VELORA</p>
+
+                        <h3>More Than Just a Meal.</h3>
+
+                        <p>
+
+                            Thoughtfully prepared dishes, a welcoming atmosphere
+                            and the pleasure of sharing a beautiful moment.
+                            We believe every visit deserves to feel special.
+
+                        </p>
+
+
+                        <div class="side-detail">
+
+                            <span class="side-icon">✦</span>
+
+                            <div>
+
+                                <strong>Thoughtful Dining</strong>
+
+                                <p>Every detail deserves attention.</p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="side-detail">
+
+                            <span class="side-icon">✦</span>
+
+                            <div>
+
+                                <strong>Beautiful Moments</strong>
+
+                                <p>Made for sharing and celebrating.</p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="side-detail">
+
+                            <span class="side-icon">✦</span>
+
+                            <div>
+
+                                <strong>Exceptional Flavours</strong>
+
+                                <p>Discover the art of international cuisine.</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </aside>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Reservation Confirmation Section -->
+
+        <section class="confirmation-section hidden" id="confirmation-section">
+
+            <div class="confirmation-card">
+
+                <div class="confirmation-symbol">✦</div>
+
+                <p class="section-label">YOUR VELORA MOMENT</p>
+
+                <h2>Thank You, <span id="confirmation-name"></span>!</h2>
+
+                <p class="confirmation-message">
+
+                    Your reservation request has been prepared.
+                    Here is a summary of the details you entered.
+
+                </p>
+
+
+                <div class="confirmation-details">
+
+                    <div>
+
+                        <span>GUESTS</span>
+
+                        <strong id="confirmation-guests"></strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>DATE</span>
+
+                        <strong id="confirmation-date"></strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>TIME</span>
+
+                        <strong id="confirmation-time"></strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>OCCASION</span>
+
+                        <strong id="confirmation-occasion"></strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <button type="button" class="new-reservation-button" id="new-reservation">
+
+                    MAKE ANOTHER REQUEST
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Reservation Closing Section -->
+
+        <section class="reservation-closing">
+
+            <p>THE ART OF EXCELLENCE</p>
+
+            <h2>We Look Forward to Welcoming You.</h2>
+
+            <a href="menu.html">EXPLORE OUR MENU →</a>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- Footer Section -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="home.html">
+                    <img src="../IMAGES/logo.png" alt="VELORA Restaurant Logo" class="footer-logo">
+                </a>
+
+                <p>The Art of Excellence</p>
+
+                <p class="footer-description">
+                    Celebrating international flavours and exceptional
+                    dining experiences.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>EXPLORE</h3>
+
+                <a href="home.html">HOME</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="menu.html">MENU</a>
+                <a href="contact.html">CONTACT US</a>
+                <a href="reservation.html">MAKE RESERVATION</a>
+                <a href="game.html">GAME ✦</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>GET IN TOUCH</h3>
+
+                <p>Sharjah, United Arab Emirates</p>
+
+                <a href="mailto:velorarestaurant1@gmail.com">velorarestaurant1@gmail.com</a>
+
+                <a href="tel:+97160000000">+971 6 000 0000</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>FOLLOW US</h3>
+
+                <a href="https://www.instagram.com/" target="_blank">Instagram ↗</a>
+                <a href="https://www.facebook.com/" target="_blank">Facebook ↗</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>&copy; 2026 VELORA. All Rights Reserved.</p>
+
+            <p>Crafted with Excellence.</p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- JavaScript Connection -->
+
+    <script src="../JS/reservation.js"></script>
+
+
+</body>
+
+</html>

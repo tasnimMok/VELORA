@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Memory Table | VELORA</title>
+
+    <link rel="stylesheet" href="../CSS/game.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER SECTION -->
+
+    <header class="header">
+
+        <div class="header-container">
+
+            <a href="home.html" class="logo">
+                <img src="../IMAGES/logo.png" alt="VELORA Restaurant Logo" class="logo-image">
+            </a>
+
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+
+            <nav class="navigation" id="navigation">
+
+                <a href="home.html">HOME</a>
+
+                <a href="about.html">ABOUT US</a>
+
+                <a href="menu.html">MENU</a>
+
+                <a href="contact.html">CONTACT US</a>
+
+                <a href="reservation.html" class="reservation-link">MAKE RESERVATION</a>
+
+                <a href="game.html" class="game-link active">GAME ✦</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- GAME INTRODUCTION -->
+
+    <section class="game-hero">
+
+        <div class="game-overlay"></div>
+
+        <div class="game-hero-content">
+
+            <p class="small-heading">A LITTLE FUN AT VELORA</p>
+
+            <h1>The Memory Table</h1>
+
+            <p class="hero-description">
+                A great dining experience is unforgettable.
+                But how good is your memory?
+            </p>
+
+            <a href="#memory-game" class="start-button">PLAY THE GAME</a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- GAME SECTION -->
+
+    <section class="game-section" id="memory-game">
+
+        <div class="game-heading">
+
+            <p class="section-label">THE CHEF'S LITTLE CHALLENGE</p>
+
+            <h2>Match the Flavours</h2>
+
+            <p>
+                Find all six matching pairs of delicious dishes.
+                Flip two cards at a time and test your memory!
+            </p>
+
+        </div>
+
+
+
+        <!-- GAME INFORMATION -->
+
+        <div class="game-info">
+
+            <div class="info-box">
+
+                <span class="info-label">MOVES</span>
+
+                <span class="info-number" id="moves">0</span>
+
+            </div>
+
+
+            <div class="info-box">
+
+                <span class="info-label">MATCHED</span>
+
+                <span class="info-number" id="matched">0 / 6</span>
+
+            </div>
+
+
+            <div class="info-box">
+
+                <span class="info-label">TIME</span>
+
+                <span class="info-number" id="timer">00:00</span>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- MEMORY CARDS -->
+
+        <div class="memory-grid" id="memory-grid">
+
+
+            <!-- PAIR 1 -->
+
+            <button class="memory-card" data-pair="pasta" onclick="flipCard(this)">
+
+                <span class="card-inner">
+
+                    <span class="card-front">✦</span>
+
+                    <span class="card-back">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=500" alt="Pasta">
+                    </span>
+
+                </span>
+
+            </button>
+
+
+            <button class="memory-card" data-pair="pasta" onclick="flipCard(this)">
+
+                <span class="card-inner">
+
+                    <span class="card-front">✦</span>
+
+                    <span class="card-back">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=500" alt="Pasta">
+                    </span>
+
+                </span>
+
+            </button>
+
+
+
+            <!-- PAIR 2 -->
+
+            <button class="memory-card" data-pair="pizza" onclick="flipCard(this)">
+
+                <span class="card-inner">
+
+                    <span class="card-front">✦</span>
+
+                    <span class="card-back">
+                        <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=500" alt="Pizza">
+                    </span>
+
+                </span>
+
+            </button>
+
+
+            <button class="memory-card" data-pair="pizza" onclick="flipCard(this)">
+
+                <span class="card-inner">
+
+                    <span class="card-front">✦</span>
+
+                    <span class="card-back">
+                        <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=500" alt="Pizza">
+                    </span>
+
+                </span>
+
+            </button>
+
+
+
+            <!-- PAIR 3 -->
+
+            <button class="memory-card" data-pair="salad" onclick="flipCard(this)">
+
+                <span class="card-inner">
+
+                    <span class="card-front">✦</span>
+
+                    <span class="card-back">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500" alt="Fresh Salad">
+                    </span>
+
+                </span>
+
+            </button>
+
+
+            <button class="memory-card" data-pair="salad" onclick="flipCard(this)">
+
+                <span class="card-inner">
+
+                    <span class="card-front">✦</span>
+
+                    <span class="card-back">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500" alt="Fresh Salad">
+                    </span>
+
+                </span>
+
+            </button>
+
+
+
+            <!-- PAIR 4 -->
+
+            <button class="memory-card" data-pair="dessert" onclick="flipCard(this)">
+
+                <span class="card-inner">
+
+                    <span class="card-front">✦</span>
+
+                    <span class="card-back">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500" alt="Dessert">
+                    </span>
+
+                </span>
+
+            </button>
+
+
+            <button class="memory-card" data-pair="dessert" onclick="flipCard(this)">
+
+                <span class="card-inner">
+
+                    <span class="card-front">✦</span>
+
+                    <span class="card-back">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500" alt="Dessert">
+                    </span>
+
+                </span>
+
+            </button>
+
+
+
+            <!-- PAIR 5 -->
+
+            <button class="memory-card" data-pair="strawberry" onclick="flipCard(this)">
+
+                <span class="card-inner">
+
+                    <span class="card-front">✦</span>
+
+                    <span class="card-back">
+                        <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=500" alt="Strawberries">
+                    </span>
+
+                </span>
+
+            </button>
+
+
+            <button class="memory-card" data-pair="strawberry" onclick="flipCard(this)">
+
+                <span class="card-inner">
+
+                    <span class="card-front">✦</span>
+
+                    <span class="card-back">
+                        <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=500" alt="Strawberries">
+                    </span>
+
+                </span>
+
+            </button>
+
+
+
+            <!-- PAIR 6 -->
+
+            <button class="memory-card" data-pair="coffee" onclick="flipCard(this)">
+
+                <span class="card-inner">
+
+                    <span class="card-front">✦</span>
+
+                    <span class="card-back">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Coffee">
+                    </span>
+
+                </span>
+
+            </button>
+
+
+            <button class="memory-card" data-pair="coffee" onclick="flipCard(this)">
+
+                <span class="card-inner">
+
+                    <span class="card-front">✦</span>
+
+                    <span class="card-back">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Coffee">
+                    </span>
+
+                </span>
+
+            </button>
+
+
+        </div>
+
+
+
+        <!-- GAME MESSAGE -->
+
+        <p class="game-message" id="game-message">
+            Ready when you are. Good luck!
+        </p>
+
+
+        <button class="restart-button" onclick="restartGame()">
+            PLAY AGAIN ↻
+        </button>
+
+
+        <!-- WINNING MESSAGE -->
+
+        <div class="win-message" id="win-message">
+
+            <div class="win-content">
+
+                <span class="win-star">✦</span>
+
+                <p class="section-label">EXCELLENT TASTE!</p>
+
+                <h2>You've Done It!</h2>
+
+                <p>
+                    You've found every matching dish.
+                    Your memory is as wonderful as your taste!
+                </p>
+
+                <p class="final-score" id="final-score"></p>
+
+                <button class="restart-button" onclick="restartGame()">
+                    PLAY AGAIN
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+```html
+<!-- FOOTER SECTION -->
+
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <!-- FOOTER BRAND -->
+
+        <div class="footer-brand">
+
+            <a href="home.html">
+                <img src="../IMAGES/logo.png" alt="VELORA Restaurant Logo" class="footer-logo">
+            </a>
+
+            <p>The Art of Excellence</p>
+
+            <p class="footer-description">
+                Celebrating international flavours and exceptional dining experiences.
+            </p>
+
+        </div>
+
+
+        <!-- EXPLORE LINKS -->
+
+        <div class="footer-column">
+
+            <h3>EXPLORE</h3>
+
+            <a href="home.html">HOME</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="menu.html">MENU</a>
+            <a href="contact.html">CONTACT US</a>
+            <a href="reservation.html">MAKE RESERVATION</a>
+            <a href="game.html">GAME ✦</a>
+
+        </div>
+
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="footer-column">
+
+            <h3>GET IN TOUCH</h3>
+
+            <p>Sharjah, United Arab Emirates</p>
+
+            <a href="mailto:velorarestaurant1@gmail.com">velorarestaurant1@gmail.com</a>
+
+            <a href="tel:+97160000000">+971 6 000 0000</a>
+
+        </div>
+
+
+        <!-- SOCIAL MEDIA -->
+
+        <div class="footer-column">
+
+            <h3>FOLLOW US</h3>
+
+            <a href="https://www.instagram.com/" target="_blank">Instagram ↗</a>
+
+            <a href="https://www.facebook.com/" target="_blank">Facebook ↗</a>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p>&copy; 2026 VELORA. All Rights Reserved.</p>
+
+        <p>Crafted with Excellence.</p>
+
+    </div>
+
+</footer>
+
+
+
+    <script src="../JS/game.js"></script>
+
+</body>
+
+</html>

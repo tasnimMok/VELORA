@@ -1,0 +1,919 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+
+/* GENERAL SETTINGS */
+
+:root {
+
+    --espresso: #211D1A;
+    --brown: #4A382E;
+    --gold: #A88B6A;
+    --beige: #E6D8C5;
+    --ivory: #F7F3ED;
+
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    background-color: var(--ivory);
+    color: var(--espresso);
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+
+/* HEADER SECTION */
+
+.header {
+
+    width: 100%;
+    min-height: 85px;
+    padding: 0 6%;
+    background-color: var(--espresso);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    z-index: 100;
+
+}
+
+
+.header-container {
+
+    width: 100%;
+    min-height: 85px;
+
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+
+.logo {
+
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+
+}
+
+
+.logo-image {
+
+    height: 55px;
+    width: auto;
+    max-width: 180px;
+
+    object-fit: contain;
+    display: block;
+
+}
+
+
+.navigation {
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+}
+
+
+.navigation a {
+
+    color: var(--ivory);
+
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1px;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+
+}
+
+
+.navigation a:hover,
+.navigation a.active {
+
+    color: var(--gold);
+
+}
+
+
+.navigation .reservation-link {
+
+    border: 1px solid var(--gold);
+    padding: 12px 17px;
+
+}
+
+
+.navigation .reservation-link:hover {
+
+    background-color: var(--gold);
+    color: var(--espresso);
+
+}
+
+
+.navigation .game-link {
+
+    color: var(--gold);
+
+}
+
+
+.menu-toggle {
+
+    display: none;
+
+    background: none;
+    color: var(--ivory);
+
+    border: none;
+
+    font-size: 27px;
+    cursor: pointer;
+
+}
+
+
+.menu-toggle span {
+
+    display: block;
+
+    width: 26px;
+    height: 2px;
+
+    background-color: var(--ivory);
+
+    margin: 6px 0;
+
+}
+
+
+
+/* GAME HERO SECTION */
+
+.game-hero {
+
+    min-height: 570px;
+
+    background-image:
+        linear-gradient(rgba(33, 29, 26, 0.68), rgba(33, 29, 26, 0.75)),
+        url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    position: relative;
+
+    padding: 120px 20px 60px;
+
+}
+
+
+.game-hero-content {
+
+    position: relative;
+    z-index: 2;
+
+    max-width: 750px;
+
+}
+
+
+.small-heading {
+
+    color: var(--gold);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.game-hero h1 {
+
+    color: var(--ivory);
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 75px;
+    font-weight: 500;
+
+    margin-bottom: 15px;
+
+}
+
+
+.hero-description {
+
+    color: var(--beige);
+
+    font-size: 13px;
+    line-height: 2;
+
+    max-width: 480px;
+    margin: auto;
+
+}
+
+
+.start-button {
+
+    display: inline-block;
+
+    margin-top: 35px;
+
+    padding: 15px 32px;
+
+    background-color: var(--gold);
+    color: var(--espresso);
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+
+}
+
+
+.start-button:hover {
+
+    background-color: var(--ivory);
+    transform: translateY(-3px);
+
+}
+
+
+
+/* GAME SECTION */
+
+.game-section {
+
+    padding: 85px 8% 100px;
+
+    text-align: center;
+
+    position: relative;
+
+}
+
+
+.game-heading {
+
+    max-width: 650px;
+    margin: 0 auto 40px;
+
+}
+
+
+.section-label {
+
+    color: var(--gold);
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.game-heading h2 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 48px;
+    font-weight: 500;
+
+    margin-bottom: 12px;
+
+}
+
+
+.game-heading > p:last-child {
+
+    color: #766B62;
+
+    font-size: 12px;
+    line-height: 2;
+
+}
+
+
+
+/* GAME INFORMATION */
+
+.game-info {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 55px;
+
+    margin: 40px auto;
+
+}
+
+
+.info-box {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+
+}
+
+
+.info-label {
+
+    color: var(--gold);
+
+    font-size: 9px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+}
+
+
+.info-number {
+
+    color: var(--espresso);
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 29px;
+    font-weight: 600;
+
+}
+
+
+
+/* MEMORY CARD GRID */
+
+.memory-grid {
+
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 18px;
+
+}
+
+
+.memory-card {
+
+    width: 100%;
+    aspect-ratio: 1 / 1;
+
+    background: none;
+    border: none;
+
+    cursor: pointer;
+
+    perspective: 1000px;
+
+}
+
+
+.card-inner {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    position: relative;
+
+    transition: transform 0.6s;
+
+    transform-style: preserve-3d;
+
+}
+
+
+.memory-card.flipped .card-inner,
+.memory-card.matched .card-inner {
+
+    transform: rotateY(180deg);
+
+}
+
+
+.card-front,
+.card-back {
+
+    width: 100%;
+    height: 100%;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    backface-visibility: hidden;
+
+    border-radius: 5px;
+
+    overflow: hidden;
+
+}
+
+
+.card-front {
+
+    background-color: var(--espresso);
+
+    border: 2px solid var(--gold);
+
+    color: var(--gold);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 45px;
+
+    transition: 0.3s ease;
+
+}
+
+
+.memory-card:hover .card-front {
+
+    background-color: var(--brown);
+
+    border-color: var(--beige);
+
+}
+
+
+.card-back {
+
+    transform: rotateY(180deg);
+
+    background-color: var(--beige);
+
+}
+
+
+.card-back img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+.memory-card.matched {
+
+    cursor: default;
+
+}
+
+
+.memory-card.matched .card-back {
+
+    border: 3px solid var(--gold);
+
+}
+
+
+
+/* GAME MESSAGE */
+
+.game-message {
+
+    color: var(--brown);
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 22px;
+
+    margin: 30px 0 20px;
+
+    min-height: 30px;
+
+}
+
+
+.restart-button {
+
+    padding: 14px 30px;
+
+    background-color: var(--espresso);
+
+    color: var(--ivory);
+
+    border: 1px solid var(--gold);
+
+    font-family: 'Montserrat', sans-serif;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+}
+
+
+.restart-button:hover {
+
+    background-color: var(--gold);
+    color: var(--espresso);
+
+}
+
+
+
+/* WINNING MESSAGE */
+
+.win-message {
+
+    display: none;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(33, 29, 26, 0.88);
+
+    z-index: 200;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+}
+
+
+.win-message.show {
+
+    display: flex;
+
+}
+
+
+.win-content {
+
+    width: 100%;
+    max-width: 450px;
+
+    padding: 50px 35px;
+
+    background-color: var(--ivory);
+
+    border: 1px solid var(--gold);
+
+    text-align: center;
+
+}
+
+
+.win-star {
+
+    color: var(--gold);
+
+    font-size: 40px;
+
+}
+
+
+.win-content h2 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 48px;
+    font-weight: 500;
+
+    margin-bottom: 15px;
+
+}
+
+
+.win-content > p:not(.section-label) {
+
+    color: #766B62;
+
+    font-size: 12px;
+    line-height: 2;
+
+}
+
+
+.final-score {
+
+    color: var(--gold) !important;
+
+    font-weight: 600;
+
+    margin: 20px 0;
+
+}
+
+
+/* FOOTER */
+
+.footer {
+    background-color: #171412;
+    color: #E6D8C5;
+    padding: 65px 8% 20px;
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.3fr 0.8fr;
+    gap: 40px;
+    padding-bottom: 50px;
+}
+
+.footer-logo {
+    height: 50px;
+    width: auto;
+    max-width: 170px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.footer-column a {
+    text-decoration: none;
+}
+
+.footer-brand > p:first-of-type {
+    color: #A88B6A;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.footer-description {
+    color: #B9ADA1;
+    font-size: 11px;
+    line-height: 1.9;
+    max-width: 250px;
+}
+
+.footer h3 {
+    color: #A88B6A;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-column a,
+.footer-column p {
+    color: #C8BDB2;
+    font-size: 11px;
+    margin-bottom: 13px;
+    transition: 0.3s;
+}
+
+.footer-column a:hover {
+    color: #A88B6A;
+}
+
+.footer-bottom {
+    border-top: 1px solid #40372F;
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.footer-bottom p {
+    color: #94877C;
+    font-size: 10px;
+}
+
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1050px) {
+
+    .navigation {
+        gap: 14px;
+    }
+
+    .navigation a {
+        font-size: 9px;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .memory-grid {
+        max-width: 750px;
+    }
+
+       .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        padding: 55px 30px;
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .header {
+        min-height: 75px;
+    }
+
+    .header-container {
+        min-height: 75px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+
+        position: absolute;
+
+        top: 75px;
+        left: 0;
+
+        width: 100%;
+
+        padding: 25px;
+
+        background-color: var(--espresso);
+
+        display: none;
+
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 22px;
+
+    }
+
+    .navigation.show {
+        display: flex;
+    }
+
+    .navigation a {
+        font-size: 11px;
+    }
+
+    .game-hero h1 {
+        font-size: 60px;
+    }
+
+    .game-section {
+        padding: 70px 5%;
+    }
+
+    .memory-grid {
+        gap: 12px;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .logo-image {
+        height: 45px;
+    }
+
+    .game-hero {
+        min-height: 500px;
+    }
+
+    .game-hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-description {
+        font-size: 11px;
+    }
+
+    .game-heading h2 {
+        font-size: 38px;
+    }
+
+    .game-info {
+        gap: 30px;
+    }
+
+    .info-number {
+        font-size: 25px;
+    }
+
+    .memory-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .card-front {
+        font-size: 35px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+
+}
+
+
+@media (max-width: 380px) {
+
+    .game-info {
+        gap: 20px;
+    }
+
+    .info-label {
+        font-size: 8px;
+    }
+
+    .memory-grid {
+        gap: 8px;
+    }
+
+}
